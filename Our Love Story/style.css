@@ -1,0 +1,299 @@
+/* Styling File: style.css (Kode yang Dirapikan) */
+
+/* GAYA DASAR */
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: #fce4ec; /* Pink Pastel Lembut */
+    color: #4a148c; /* Ungu Gelap untuk Kontras */
+    margin: 0;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* KELAS UMUM */
+.hidden {
+    display: none !important;
+}
+
+/* --- 1. GAYA LOGIN PAGE --- */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffcdd2 0%, #f8bbd0 100%);
+}
+
+.login-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    max-width: 350px;
+    width: 90%;
+}
+
+.login-card h1 {
+    font-family: 'Parisienne', cursive;
+    color: #880e4f;
+    margin-top: 0;
+}
+
+#password-input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 15px 0;
+    border: 1px solid #ff80ab;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+.login-card button {
+    /* Menggunakan gaya tombol yang sama dengan magic-button */
+    background-color: #e91e63; 
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px #c2185b;
+}
+
+.login-card button:hover {
+    background-color: #d81b60;
+}
+
+.error-message {
+    color: #c62828;
+    margin-top: 15px;
+    height: 20px;
+}
+
+
+/* --- 2. GAYA EFEK LOVE (CANVAS) & Z-INDEX --- */
+#love-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Ditaruh di belakang semua konten */
+}
+
+/* Memastikan konten utama berada di atas canvas */
+.hero-section, .story-section, footer {
+    position: relative;
+    z-index: 1; 
+}
+
+/* --- 3. GAYA KONTEN UTAMA --- */
+.hero-section {
+    background: none; /* Dihapus karena ada canvas di background */
+    padding: 80px 20px 40px;
+    box-shadow: none;
+}
+
+.title-main {
+    font-family: 'Parisienne', cursive;
+    font-size: 4em;
+    color: #880e4f;
+    margin-bottom: 5px;
+    animation: fadeInDown 2s ease-out;
+}
+
+.subtitle {
+    font-size: 1.5em;
+    font-weight: 400;
+    margin-top: 0;
+    color: #ad1457;
+    animation: fadeInUp 2.5s ease-out;
+}
+
+.date-container {
+    background: rgba(255, 255, 255, 0.7);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+    border: 1px solid #e91e63;
+}
+
+.since-date span {
+    font-weight: 600;
+    color: #e91e63;
+}
+
+.days-count {
+    font-size: 2.5em;
+    font-weight: 600;
+    color: #880e4f;
+    margin: 5px 0 0;
+}
+
+.magic-button {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    margin-top: 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px #c2185b;
+}
+
+.magic-button:hover {
+    background-color: #d81b60;
+}
+
+.magic-button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px #c2185b;
+}
+
+.story-section {
+    padding: 50px 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.story-card {
+    background-color: rgba(255, 255, 255, 0.9); /* Transparansi agar love terlihat */
+    border-radius: 15px;
+    padding: 30px;
+    margin: 25px 0;
+    width: 80%;
+    max-width: 600px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); 
+    text-align: left;
+    transition: transform 0.5s ease-out;
+}
+
+.story-card:hover {
+    transform: scale(1.03);
+}
+
+.story-card h3 {
+    color: #e91e63;
+    font-family: 'Parisienne', cursive;
+    font-size: 2em;
+    border-bottom: 2px dashed #f8bbd0;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.story-card p {
+    color: #333;
+}
+
+.story-note {
+    font-style: italic;
+    color: #880e4f !important;
+    border-left: 5px solid #ff80ab;
+    padding-left: 10px;
+}
+
+/* --- 4. GAYA MODAL GALERI --- */
+.modal-gallery {
+    position: fixed;
+    z-index: 100; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; 
+    background-color: rgba(0, 0, 0, 0.8);
+    animation: fadeIn 0.5s;
+}
+
+.modal-content {
+    background-color: #fff8e1;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 80%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    position: relative;
+    animation: slideInTop 0.6s;
+}
+
+.modal-content h2 {
+    font-family: 'Parisienne', cursive;
+    color: #ad1457;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.gallery-subtitle {
+    color: #4a148c;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #e91e63;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 10px;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #ff80ab;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-out;
+    cursor: pointer;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.05) rotate(-2deg);
+    border-color: #880e4f;
+}
+
+/* --- 5. ANIMATIONS --- */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideInTop {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}

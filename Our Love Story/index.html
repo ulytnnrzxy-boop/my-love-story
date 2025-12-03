@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Sayangkuu Ibnu Bagas Saputra - My Love</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Parisienne&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-page" class="login-container">
+        <div class="login-card">
+            <h1>Allowww Sayanggg</h1>
+            <p>Masukkan kunci rahasia kita untuk melanjutkan.</p>
+            <input type="password" id="password-input" placeholder="Kunci Rahasia..." required>
+            <button onclick="checkPassword()">Masuk</button>
+            <p id="login-message" class="error-message"></p>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        
+        <canvas id="love-canvas"></canvas>
+
+        <header class="hero-section">
+            <h1 class="title-main">Our Love Story</h1>
+            <h2 class="subtitle">Kisah U & I</h2>
+            <div class="date-container">
+                <p class="since-date">Sejak: <span>25 February 2024</span></p>
+                <p class="countdown-label">Hari Kita Bersama:</p>
+                <p id="days-together" class="days-count">Menghitung...</p>
+            </div>
+            <button id="magic-button" class="magic-button">Klik Aku!</button>
+        </header>
+
+        <main>
+            <section class="story-section">
+                <div class="story-card left">
+                    <h3>Awal Pertemuan 🌟</h3>
+                    <p>Ingatkah hari itu? Saat pertama kali kita bertemu di Sosmed? Dunia terasa sedikit berbeda sejak saat itu. Aku tak pernah menyangka...</p>
+                    <p class="story-note">"Walaupun aku gampang ngambek, marah, kadang terihat ga peduli sama kamuu, sebenarnya itu hanya sifat emosional ku ajaa kok sayang mungkin karena aku kangen. Maafin juga kalau aku terlalu egois buat kamuu, tapi kamu sudah sangat sabar ngadepin akuu timaaciii yaa sayangkuuu. Semoga kamu sehat selalu panjang umur dan lancar rezeki nya biar bisa bahagiakan aku dengan semua cara kamu ituu "</p>
+                </div>
+                
+                <div class="story-card right">
+                    <h3>Momen Favorit 💌</h3>
+                    <p>Bagiku, momen terbaik adalah saat awal aku nemuin kamuu. Itu selalu membuatku sadar betapa berharganya kamu sayanggg.</p>
+                </div>
+                
+                <div class="story-card left final">
+                    <h3>Masa Depan Kita ✨</h3>
+                    <p>Timaaciii udaaa jadi bagian terindah dalam hidup akuuu. Aku janji sayang akan selalu mencintai kamuu, mendukung kamuu, dan menua bersamamu. Aku mencintaimu, Sayanggg. TETAP USAHAKAN AKU UNTUK SELALU MENJADI CEWE CERIA KAMUUU, APAPUN KONDISINYA YAA SAYANGGG!</p>
+                </div>
+
+                <button id="gallery-button" class="magic-button" onclick="openModal()">
+                    Lihat Galeri Memori Kita 📸
+                </button>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Milikmu Selamanya. Dibuat dengan ❤ oleh Cewee Canciii Kamuuu</p>
+        </footer>
+        
+        <div id="photo-modal" class="modal-gallery hidden">
+            <div class="modal-content">
+                <span class="close-button" onclick="closeModal()">&times;</span>
+                <h2>📸 Memori Kita</h2>
+                <p class="gallery-subtitle">Setiap foto punya cerita cinta kita sendiri.</p>
+                <div class="photo-grid">
+                    <img src="img/Gambar 1.jpg" alt="Foto Kencan Pertama">
+                    <img src="img/Gambar 2.jpg" alt="Foto Liburan Seru">
+                    <img src="img/Gambar 3.jpg" alt="Foto Momen Spesial">
+                    <img src="img/Gambar 4.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 5.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 6.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 7.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 8.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 9.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 10.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 11.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 12.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 13.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 14.jpg" alt="Foto Selfie Lucu">
+                    <img src="img/Gambar 15.jpg" alt="Foto Selfie Lucu">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
